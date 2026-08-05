@@ -1,0 +1,21 @@
+name,surname,championship_name,category,team_name,end_year,expected_standing,team_loyalty,country,dob,elo,race_skill,qualifying_skill,aggression,defending,stamina,consistency,start_reactions,wet_skill,tyre_management,fuel_management,blue_flag_conceding,weather_tyre_changes,avoidance_of_mistakes,avoidance_of_forced_mistakes,setup_downforce,setup_downforce_randomness
+Jack,Brabham,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Brabham Racing Organisation,1967,14,0.7,AUS,1926/04/02,1810,0.74,0.74,0.68,0.71,0.73,0.72,0.71,0.72,0.75,0.74,0.7,0.7,0.72,0.71,0.76,0.25
+Jochen,Rindt,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Brabham Racing Organisation,1967,6,0.8,AUT,1942/04/18,1925,0.81,0.85,0.79,0.78,0.8,0.79,0.78,0.79,0.79,0.78,0.76,0.77,0.79,0.78,0.75,0.18
+Denny,Hulme,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Bruce McLaren Motor Racing,1967,3,0.8,NZL,1936/06/18,2020,0.87,0.87,0.81,0.84,0.86,0.89,0.84,0.85,0.88,0.87,0.82,0.83,0.89,0.88,0.67,0.21
+Bruce,McLaren,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Bruce McLaren Motor Racing,1967,5,0.8,NZL,1937/08/30,1945,0.82,0.82,0.76,0.79,0.81,0.84,0.79,0.8,0.8,0.79,0.77,0.78,0.84,0.83,0.64,0.22
+Lucien,Bianchi,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Cooper Car Company,1967,16,0.7,BEL,1934/11/10,1750,0.7,0.7,0.64,0.67,0.69,0.68,0.67,0.68,0.68,0.67,0.7,0.66,0.68,0.67,0.6,0.2
+Vic,Elford,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Cooper Car Company,1967,18,0.7,GBR,1935/06/10,1725,0.68,0.68,0.62,0.65,0.67,0.66,0.65,0.66,0.66,0.65,0.7,0.64,0.66,0.65,0.6,0.27
+Jo,Schlesser,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Honda Racing,1967,24,0.7,FRA,1928/05/18,1675,0.65,0.65,0.6,0.62,0.64,0.63,0.62,0.63,0.63,0.62,0.7,0.61,0.63,0.62,0.64,0.26
+John,Surtees,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Honda Racing,1967,7,0.8,GBR,1934/02/11,1895,0.79,0.79,0.77,0.76,0.78,0.77,0.76,0.77,0.77,0.76,0.74,0.75,0.77,0.76,0.72,0.18
+Jean-Pierre,Beltoise,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Matra Sports,1967,10,0.7,FRA,1937/04/26,1840,0.76,0.76,0.7,0.73,0.75,0.74,0.73,0.74,0.74,0.73,0.71,0.72,0.74,0.73,0.75,0.24
+Jackie,Stewart,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Matra Sports,1967,2,0.8,GBR,1939/06/11,2075,0.91,0.95,0.89,0.88,0.9,0.93,0.88,0.94,0.92,0.91,0.86,0.92,0.93,0.92,0.69,0.14
+Richard,Attwood,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Owen Racing Organisation,1967,19,0.7,GBR,1940/04/04,1715,0.67,0.67,0.61,0.64,0.66,0.65,0.64,0.65,0.65,0.64,0.7,0.63,0.65,0.64,0.6,0.23
+Pedro,Rodriguez,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Owen Racing Organisation,1967,8,0.8,MEX,1940/01/18,1875,0.78,0.78,0.72,0.75,0.77,0.76,0.75,0.81,0.76,0.75,0.73,0.79,0.76,0.75,0.73,0.21
+Piers,Courage,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Reg Parnell Racing,1967,17,0.7,GBR,1942/05/27,1745,0.69,0.69,0.63,0.66,0.68,0.67,0.66,0.67,0.67,0.66,0.7,0.65,0.67,0.66,0.63,0.2
+Chris,Irwin,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Reg Parnell Racing,1967,20,0.7,GBR,1942/06/27,1705,0.67,0.67,0.61,0.64,0.66,0.65,0.64,0.65,0.65,0.64,0.7,0.63,0.65,0.64,0.76,0.23
+Chris,Amon,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Scuderia Ferrari,1967,4,0.8,NZL,1943/07/20,1960,0.83,0.87,0.77,0.8,0.82,0.81,0.8,0.81,0.81,0.8,0.78,0.79,0.81,0.8,0.67,0.2
+Jacky,Ickx,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Scuderia Ferrari,1967,9,0.7,BEL,1945/01/01,1885,0.79,0.79,0.77,0.76,0.78,0.77,0.76,0.82,0.77,0.76,0.74,0.8,0.77,0.76,0.65,0.21
+Dave,Charlton,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Scuderia Scribante,1967,22,0.7,ZAF,1936/10/27,1690,0.66,0.66,0.6,0.63,0.65,0.64,0.63,0.64,0.64,0.63,0.7,0.62,0.64,0.63,0.76,0.26
+John,Love,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Scuderia Scribante,1967,21,0.7,ZWE,1924/12/07,1700,0.67,0.67,0.6,0.64,0.66,0.65,0.64,0.65,0.65,0.64,0.7,0.62,0.65,0.64,0.63,0.29
+Jim,Clark,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Team Lotus,1967,11,0.7,GBR,1936/03/04,2050,0.89,0.93,0.87,0.86,0.88,0.87,0.86,0.92,0.87,0.86,0.84,0.9,0.87,0.86,0.6,0.2
+Graham,Hill,Formula 1 (Vintage Gen 1),F-Vintage_Gen1,Team Lotus,1967,1,0.8,GBR,1929/02/15,2090,0.92,0.96,0.86,0.89,0.91,0.93,0.89,0.9,0.93,0.92,0.87,0.88,0.93,0.92,0.67,0.13
